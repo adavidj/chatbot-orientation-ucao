@@ -1,0 +1,70 @@
+{
+  "faq": [
+    {
+      "question": "Comment s'inscrire ?",
+      "answer": "Pour vous inscrire, vous devez vous rendre sur la plateforme d'inscription en ligne avec vos documents requis : acte de naissance, relevé de notes du bac, et photos d'identité."
+    },
+    {
+      "question": "Où se trouve la bibliothèque ?",
+      "answer": "La bibliothèque centrale est située à côté du bâtiment administratif. Elle est ouverte de 8h à 20h en semaine."
+    },
+    {
+      "question": "Comment obtenir une carte d'étudiant ?",
+      "answer": "La carte d'étudiant est délivrée par le service de scolarité après validation de votre inscription finale."
+    },
+    {
+      "question": "Bourses",
+      "answer": "Les demandes de bourses se font via le portail national des oeuvres universitaires durant le premier mois de la rentrée."
+    }
+  ],
+  "reglements": [
+    {
+      "titre": "Assiduité",
+      "contenu": "La présence aux cours, TD et TP est obligatoire. Plus de trois absences non justifiées peuvent entraîner une exclusion du module."
+    },
+    {
+      "titre": "Examens",
+      "contenu": "Tout étudiant doit se présenter 15 minutes avant le début de l'épreuve. L'usage du téléphone portable est strictement interdit."
+    },
+    {
+      "titre": "Code de conduite",
+      "contenu": "Le respect mutuel entre étudiants et personnel est de rigueur au sein du campus."
+    }
+  ],
+  "orientation": [
+    {
+      "domaine": "Sciences et Technologies",
+      "description": "Filières incluant l'Informatique, le Génie Civil, l'Électronique et la Mécanique. Idéal pour les profils techniques."
+    },
+    {
+      "domaine": "Sciences de la Santé",
+      "description": "Médecine, Pharmacie et Chirurgie Dentaire. Requiert souvent une moyenne élevée au Bac."
+    },
+    {
+      "domaine": "Lettres et Langues",
+      "description": "Études Françaises, Anglaises, Arabes, et Traduction. Pour les passionnés de littérature et communication."
+    },
+    {
+      "domaine": "Économie et Gestion",
+      "description": "Management, Comptabilité et Sciences Économiques. Prépare aux métiers de l'entreprise."
+    }
+  ],
+  "services": [
+    {
+      "nom": "Service Médical",
+      "description": "Offre des consultations gratuites aux étudiants. Situé au rez-de-chaussée du pavillon C."
+    },
+    {
+      "nom": "Service des Sports",
+      "description": "Gère les équipes universitaires (football, basket, athlétisme). Inscription au complexe sportif."
+    },
+    {
+      "nom": "Restauration",
+      "description": "Le restaurant universitaire propose des repas midi et soir sur présentation du ticket ou de la carte d'étudiant."
+    },
+    {
+      "nom": "Transport",
+      "description": "Des bus universitaires assurent la liaison entre les cités et les facultés."
+    }
+  ]
+}
